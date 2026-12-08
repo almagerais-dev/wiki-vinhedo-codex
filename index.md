@@ -74,7 +74,8 @@ atualiza a cada ingestão. Veja as convenções em `AGENTS.md`.
 
 ## Produtos
 
-Fichas dos 95 PDFs em `raw/fichas-tecnicas/comercial/` e 1 PDF em `raw/fichas-tecnicas/biologicos/`. O que a bula diz não é aplicação de campo.
+Catálogo de produtos identificados nas fichas técnicas locais ou confirmados pelo chat. As
+aplicações de campo ficam nos eventos.
 
 - [[_modelo-produto]] — gabarito.
 - [[abamectin-72-ec-nortox]] — acaricida e inseticida; a bula não lista uva.
