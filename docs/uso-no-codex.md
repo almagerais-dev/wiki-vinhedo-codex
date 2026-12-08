@@ -6,11 +6,16 @@ com `almagerais-dev/wiki-vinhedo` nem crie worktrees por padrão.
 
 ## Consultar
 
+Inicie a sessão com o checkout de `almagerais-dev/wiki-vinhedo-codex` disponível no ambiente.
+Desde a primeira pergunta, o Codex localiza o checkout, abre `index.md` e busca as evidências
+em `wiki/` e `raw/`. As respostas citam arquivos do repositório e ignoram documentos vinculados
+à sessão. Se o assunto não estiver no índice, o Codex busca nos arquivos do checkout.
+
 Peça, por exemplo: “Compare o manejo dos setores 2 e 4 em setembro de 2026”. O Codex deve ler
 [consultar-historico-setorial](../.agents/skills/consultar-historico-setorial/SKILL.md), localizar
 os índices mensais e abrir os eventos antes de responder com citações. Ausência de índice não
 significa ausência de evento; relações exigem defasagem, confiança e distinção entre correlação
-e causalidade. Uma consulta pode usar apenas as fontes locais.
+e causalidade.
 
 ## Registrar pelo chat
 

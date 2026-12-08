@@ -43,11 +43,12 @@ Navegação: `index.md` (catálogo de páginas) e `log.md` (histórico cronológ
 - **Registrar pelo chat**: relate o que aconteceu, quando e em quais setores. O agente esclarece
   dúvidas no chat, preserva a mensagem como fonte e atualiza eventos e históricos da wiki.
 - **Outras fontes**: coloque documentos em `raw/` e peça ao agente para processá-los.
-- **Pesquisar**: o agente pode buscar conhecimento externo, priorizando estudos de viticultura em
-  clima tropical sem excluir referências internacionais relevantes.
+- **Pesquisar**: quando solicitado explicitamente, o agente pode pesquisar fora da wiki,
+  priorizando estudos de viticultura em clima tropical.
 - **Consultar setores**: o agente usa históricos mensais para localizar os eventos pertinentes, sem
   carregar todo o histórico quando a pergunta não exige.
-- **Perguntar**: faça perguntas; boas respostas viram páginas novas na `wiki/`.
+- **Perguntar**: desde a primeira pergunta, o agente consulta o checkout e cita os arquivos que
+  sustentam a resposta. Documentos vinculados à sessão ficam fora da consulta.
 - **Revisar**: peça periodicamente uma revisão (contradições, dados vencidos, lacunas).
 
 As convenções detalhadas estão em `AGENTS.md`.
