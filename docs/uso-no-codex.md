@@ -19,11 +19,14 @@ e causalidade.
 
 ## Registrar pelo chat
 
-O operador relata diretamente aqui as operações e observações. Exemplo: “Hoje fizemos o
-desbrote no setor 3”. O agente segue
+O agrônomo ou operador pode ditar pelo modo de transcrição de voz ou digitar na conversa. Pode
+começar com “Sou o agrônomo responsável por Macaia. Hoje fizemos o desbrote no setor 3”.
+O agente usa a identificação declarada e esclarece a autoria quando necessário. Ele segue
 [registrar-relatos-chat](../.agents/skills/registrar-relatos-chat/SKILL.md), esclarece dados
 faltantes na conversa, preserva a mensagem literal em `raw/` e atualiza eventos, índices mensais,
 setores e safra. Perguntas e operações planejadas não viram fatos realizados.
+Se ouvir um produto parecido com um do catálogo, o agente pergunta se é o mesmo. Se for outro,
+confirma a identificação e abre uma ficha no repositório, com link no índice e fonte em `raw/`.
 O painel `wiki/pendencias.md` reúne dúvidas abertas e resoluções; atualize-o junto com o log.
 Exemplos didáticos ficam em `docs/exemplos/` e não são evidência de campo.
 
@@ -42,8 +45,8 @@ validação, avisos e pendências antes de publicar. Não há build ou servidor 
 
 ## Encerramento do fluxo anterior
 
-Desde 2026-10-26, não se consultam notas do Granola nem se buscam transcrições, e não há rotina
-diária de coleta. Os guias de agendamento foram retirados. Nenhuma automação foi encontrada na
+Desde 2026-10-26, os registros chegam diretamente pelo chat, inclusive por ditado, e a coleta diária
+via Granola foi encerrada. Os guias de agendamento foram retirados. Nenhuma automação foi encontrada na
 conta do ChatGPT durante esta mudança. Agendamentos em sistemas externos não foram verificados.
 O acervo histórico mantém suas fontes e `granola_id`; `tools/granola-ingeridos.py` é apenas uma
 ferramenta opcional de auditoria local desse legado, sem requisito no atendimento por chat.

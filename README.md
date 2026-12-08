@@ -13,8 +13,8 @@ automática ou alterações no repositório original. O conhecimento importado p
 
 As skills do Codex ficam em `.agents/skills/`; os arquivos em `.cursor/skills/`
 encaminham para os mesmos procedimentos canônicos. Consulte o [guia de uso no Codex](docs/uso-no-codex.md).
-Os registros de campo são informados pelo operador diretamente no chat. Não há coleta diária
-nem busca de transcrições; o fluxo anterior do Granola foi encerrado.
+O agrônomo ou operador envia os registros de campo diretamente no chat, por texto ou ditado.
+O fluxo anterior do Granola foi encerrado.
 
 ## Locais de cultivo
 
@@ -40,8 +40,8 @@ Navegação: `index.md` (catálogo de páginas) e `log.md` (histórico cronológ
 
 ## Como usar (resumo)
 
-- **Registrar pelo chat**: relate o que aconteceu, quando e em quais setores. O agente esclarece
-  dúvidas no chat, preserva a mensagem como fonte e atualiza eventos e históricos da wiki.
+- **Registrar pelo chat**: relate o que aconteceu, quando e em quais setores. O agente preserva
+  a mensagem como fonte, confirma produtos ambíguos e atualiza o catálogo, os eventos e os históricos.
 - **Outras fontes**: coloque documentos em `raw/` e peça ao agente para processá-los.
 - **Pesquisar**: quando solicitado explicitamente, o agente pode pesquisar fora da wiki,
   priorizando estudos de viticultura em clima tropical.

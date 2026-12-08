@@ -2,7 +2,7 @@
 tipo: produto
 titulo: <nome comercial como impresso>
 nome_comercial: <nome comercial>
-funcao: <fungicida | inseticida | acaricida | herbicida | adjuvante | fertilizante | outro>
+funcao: <fungicida | inseticida | acaricida | herbicida | adjuvante | fertilizante | outro | null>
 ingredientes_ativos: []
 formulacao: <sigla impressa, ou null>
 registro_mapa: <número, "isento" ou null>
@@ -17,8 +17,9 @@ atualizado_em: <AAAA-MM-DD>
 
 # <Nome comercial>
 
-Síntese do que está escrito nos documentos de `fontes`. O que o documento não diz fica em lacuna.
-Isto não é fato de campo.
+Identificação confirmada e síntese dos documentos técnicos citados em `fontes`. Para produto
+confirmado pelo chat, cite o relato preservado em `raw/` e explicite a falta de documentação
+técnica quando for o caso. Doses e observações de campo ficam nos eventos.
 
 ## Identificação
 
