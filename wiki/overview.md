@@ -9,7 +9,7 @@ fontes:
   - raw/mapa-plantio/2026-08-29-mapa-rotulado-setores.png
   - dados-vivos/estacao-meteorologica.md
   - dados-vivos/gestao-vinicola.md
-atualizado_em: 2026-10-26
+atualizado_em: 2026-12-19
 ---
 
 # Visão geral — Vinhedo Alma Gerais
@@ -48,3 +48,10 @@ vinhedo, com links para os hubs principais. Deve caber "de olhada" e sempre apon
 - **Registro:** novos relatos são recebidos diretamente no chat e preservados como fontes.
 - **Pendências:** datas, produtos, doses, estágios e relações cadastrais ainda exigem
   esclarecimentos; ver [[pendencias]].
+
+## Consulta de 19/12/2026
+
+A estação 966 estava online às 11h (Brasília), com 29,7 °C, umidade de 64% e sem chuva no instante da leitura. O InnoVint permitiu ler a conta Alma Gerais, lotes e recebimentos. A consulta foi amostral e não atualiza a fenologia.
+
+- WS Clima, `dados-vivos/estacao-meteorologica.md`, GET /stations/966/details e /stations/966/data/current.
+- InnoVint, `dados-vivos/gestao-vinicola.md`, GET /api/v1/wineries e, na vinícola wnry_V901KQJ58M316DV7NDEP64ZW, /lots?limit=1 e /actions/receiveFruitActions?limit=1.

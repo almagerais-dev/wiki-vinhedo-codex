@@ -98,4 +98,6 @@ Confira que nenhuma fonte preexistente de `raw/` foi alterada ou apagada e que c
 sua fonte. Confira a cobertura dos produtos citados, os links para as fichas e o índice de produtos.
 O utilitário legado `tools/granola-ingeridos.py` não é necessário para registros de chat.
 Responda com os fatos registrados, datas e setores, links das fichas novas ou confirmadas e perguntas pendentes.
-Apresente validação e alterações antes de publicar; não faça merge sem autorização explícita.
+Siga o protocolo de sincronização, publicação e merge delegado ao Codex em `AGENTS.md`.
+Inclua a validação e as alterações no resumo de gestão do PR. Para o operador, siga a seção
+“Atendimento aos operadores de campo” e confirme o resultado sem termos de Git.
