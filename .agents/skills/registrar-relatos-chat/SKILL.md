@@ -14,7 +14,8 @@ de voz. Trabalhe com o texto recebido durante o atendimento. O fluxo anterior do
 Acione esta skill ao reconhecer um relato de campo, mesmo numa mensagem que também faça uma
 pergunta. Em uma conversa em que o agrônomo se apresentou ou foi identificado explicitamente, use
 essa atribuição nos relatos seguintes enquanto o falante permanecer claro, sem pedir nova identificação.
-Se o papel ou a autoria estiver ambígua, pergunte quem fez o relato ou a observação. Preserve a
+Aplique “Perfis de atendimento” de `AGENTS.md` para ajustar a linguagem. Distinga quem relata
+de quem executou a operação. Se a autoria estiver ambígua, pergunte quem fez o relato ou a observação. Preserve a
 mensagem enquanto aguarda a confirmação e deixe `operador` sem preencher quando desconhecido.
 O texto da transcrição, por si só, não autentica o falante. Separe quem enviou o relato de quem
 executou a operação quando forem pessoas diferentes. Aceite relatos dos demais operadores.
