@@ -36,6 +36,17 @@ O usuário delegou ao Codex a publicação e o merge dos PRs das tarefas desta w
 4. Confirme o merge no GitHub, rode `git fetch origin main`, verifique o commit incorporado em
    `origin/main` e confira `git status -sb`. Informe o resultado e qualquer pendência local.
 
+### Atendimento aos operadores de campo
+
+- Para Pedro e demais operadores, cuide de toda a publicação em segundo plano durante a tarefa.
+  Pergunte apenas pelos dados de campo necessários. Nunca solicite ações no GitHub.
+- Para a gestão, centralize cada relato no histórico da wiki com autoria informada, data, setores,
+  operações e pendências. Registre no PR o resumo, as fontes, o diff e a validação antes do merge.
+  Em sessões de campo, apresente os detalhes técnicos apenas nesse registro de gestão.
+- Responda ao operador em linguagem de campo. Confirme o que entrou na base compartilhada só após
+  verificar o merge. Se faltar informação ou a publicação falhar, explique em linguagem simples
+  o que ficou pendente. Não declare que o gestor recebeu mensagem sem confirmação de entrega.
+
 ## Primeira pergunta sobre o vinhedo
 
 Em toda sessão, inclusive na primeira pergunta sobre a Alma Gerais, Macaia ou o vinhedo,
