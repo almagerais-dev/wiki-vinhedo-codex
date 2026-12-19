@@ -7,6 +7,35 @@ Padrão de referência: [LLM Wiki (Karpathy)](https://gist.github.com/karpathy/4
 
 ---
 
+## Sincronização e merge pelo Codex
+
+O usuário delegou ao Codex a publicação e o merge dos PRs das tarefas desta wiki em
+`almagerais-dev/wiki-vinhedo-codex`, salvo instrução contrária na tarefa.
+
+### No início de cada sessão, antes de consultar ou editar a wiki
+
+1. Confira o destino de `origin` e rode `git status -sb` e `git fetch origin main`.
+   Compare com `git rev-list --left-right --count origin/main...HEAD`.
+2. Confira no GitHub os PRs da tarefa, inclusive os já incorporados. Para continuar um PR
+   aberto, busque também a branch remota dele explicitamente e confira os commits locais.
+3. Com a árvore limpa, atualize por avanço rápido quando possível (`git merge --ff-only origin/main`
+   se a branch estiver apenas atrasada). Inicie trabalho novo em branch própria a partir de
+   `origin/main`. Preserve alterações locais e commits divergentes. Não force push nem descarte
+   trabalho. Se a atualização falhar, informe a limitação e não trate a cópia como atualizada.
+
+### Ao concluir alterações
+
+1. Revise o diff completo do PR e execute `git diff --check` e `python3 tools/validar-wiki.py`.
+   Apresente o resumo das mudanças, erros, avisos e pendências antes de publicar.
+2. Faça commit apenas do escopo da tarefa, envie a branch ao origin e atualize o PR existente
+   ou abra um PR para `main`. Sem mudanças ou commits pendentes, não crie PR.
+3. Confira novamente a base, o conteúdo e o SHA remoto. Com validação aprovada, sem conflitos
+   e satisfeitas as exigências do GitHub, faça o merge pelo PR sem pedir nova confirmação,
+   vinculando a operação ao SHA revisado. Se o conteúdo mudar, revise e valide novamente.
+   Não incorpore trabalho alheio à tarefa nem contorne proteções. Informe bloqueios e o link do PR.
+4. Confirme o merge no GitHub, rode `git fetch origin main`, verifique o commit incorporado em
+   `origin/main` e confira `git status -sb`. Informe o resultado e qualquer pendência local.
+
 ## Primeira pergunta sobre o vinhedo
 
 Em toda sessão, inclusive na primeira pergunta sobre a Alma Gerais, Macaia ou o vinhedo,
@@ -326,5 +355,5 @@ Não há dependências para instalar, nem serviço para subir, nem suíte de tes
 - Execute `python3 tools/validar-wiki.py` na raiz da wiki. O script `granola-ingeridos.py`
   serve apenas para auditoria local do acervo legado, sem consulta externa nem coleta.
   Relate erros, avisos e pendências separadamente; apresente o diff e os resultados antes de
-  publicar. Não faça merge nem habilite auto-merge sem autorização explícita.
+  publicar. Siga o protocolo de sincronização e merge acima.
 - Guia de uso: [docs/uso-no-codex.md](docs/uso-no-codex.md).
