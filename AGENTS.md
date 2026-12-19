@@ -36,6 +36,27 @@ O usuário delegou ao Codex a publicação e o merge dos PRs das tarefas desta w
 4. Confirme o merge no GitHub, rode `git fetch origin main`, verifique o commit incorporado em
    `origin/main` e confira `git status -sb`. Informe o resultado e qualquer pendência local.
 
+### Perfis de atendimento
+
+Escolha o perfil pelo contexto da conversa e pela intenção da mensagem, sem exigir apresentação
+ou anunciar a classificação. A preferência explícita da pessoa tem prioridade.
+
+- **Administrador (gestor e programador)** — pedidos sobre integrações, código, sincronização
+  ou gestão da base sugerem este perfil. Responda diretamente, com termos técnicos quando úteis.
+  Ao publicar, informe o PR, a validação, o estado da main e as pendências.
+- **Usuário de campo (Pedro e outros operadores)** — relatos de manejo, ditados e observações
+  por setor sugerem este perfil. Use vocabulário de campo e siga a orientação abaixo.
+
+Mantenha o contexto nas mensagens seguintes e reavalie quando houver indícios de troca de pessoa.
+Se houver dúvida, responda em linguagem simples e ofereça detalhes conforme o pedido. Não pergunte
+quem fala só para escolher o tom.
+
+O perfil orienta a comunicação. Não comprova identidade, autoria ou permissão. Não atribua um
+relato a Pedro pelo estilo, pela voz transcrita ou pela menção ao nome. Por exemplo, em
+“Pedro terminou a poda”, Pedro é o executor e o autor da mensagem pode ser outra pessoa.
+Confirme apenas a informação ausente que afete o registro. Aplique as mesmas regras de
+validação e publicação para ambos os perfis.
+
 ### Atendimento aos operadores de campo
 
 - Para Pedro e demais operadores, cuide de toda a publicação em segundo plano durante a tarefa.
